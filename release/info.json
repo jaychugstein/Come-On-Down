@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 3,
+  "title": "Come On Down",
+  "description": "A feel-good game-show chain of bonus games where you can't lose: every game feeds the next. Spin the Dice-O-Matic slot machine for dice, throw them for coins, drop the coins down the Plunko board for cash, prizes and a mystery box, spin the grand wheel, open your mystery box, then risk your cash on a double-or-nothing coin flip. Your cash plus your prizes is your score; your best is saved.",
+  "author": "jaychugstein",
+  "version": "1.0.0",
+  "date": "2026-11-07",
+  "genre": "Casino",
+  "license": "MIT",
+  "sourceUrl": "https://github.com/jaychugstein/Come-On-Down",
+  "binaries": [
+    {
+      "title": "Come On Down",
+      "filename": "ComeOnDown.hex",
+      "device": "ArduboyFX",
+      "flashdata": "ComeOnDown-fxdata.bin",
+      "flashsave": "ComeOnDown-fxsave.bin",
+      "cartimage": "title.png",
+      "titleimage": "title.png"
+    }
+  ]
+}
