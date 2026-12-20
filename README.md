@@ -7,9 +7,14 @@ Pull the slot machine for dice, throw the dice for coins, drop the coins down th
 for cash and prizes, spin the grand wheel, open a mystery box, then decide whether to risk it
 all on a coin flip.
 
-By **jaychugstein** · MIT License · Arduboy FX / FX-C (uses the FX flash chip).
+By **Jay Chugstein** (jaychugstein) · MIT License · Arduboy FX / FX-C (uses the FX flash chip).
 
-**Play it in your browser:** https://jaychugstein.github.io/Come-On-Down/ (works on phones too)
+## Get it
+
+- **In your browser:** [play it now](https://jaychugstein.github.io/Come-On-Down/) (works on phones too)
+- **On your Arduboy FX or FX-C:** get the `.arduboy` file from [Releases](https://github.com/jaychugstein/Come-On-Down/releases/latest)
+- **On your POOM:** [install it from this page](https://jaychugstein.github.io/POOM-Apps/#arduboy)
+- **All 15 of my games at once:** [The Jay Chugstein Collection](https://github.com/jaychugstein/Arduboy-Collection)
 
 <table>
 <tr><td><img src="images/screenshot1.png" width="384"></td><td><img src="images/screenshot2.png" width="384"></td></tr>
@@ -66,5 +71,23 @@ The ready-made files are in [`release/`](release/):
 - **Art and text:** the font, text, prize names and pictures, and the title screen are made by
   the Python scripts in `art/`. Run `fxpack.py`, which writes `fxdata.h` and the FX data.
 
-The web player in `docs/` uses [Ardens](https://github.com/tiberiusbrown/arduboy_emulator)
-by tiberiusbrown (see `docs/ARDENS_LICENSE.txt`).
+The web player in `docs/` runs the real game file in the Ardens emulator.
+
+## Credits
+
+Made by Jay Chugstein (jaychugstein). I didn't make the parts below. These people did, and I'm grateful to every one of them.
+
+| What | Who | Licence |
+| --- | --- | --- |
+| [Arduboy2](https://github.com/MLXXXp/Arduboy2) | Scott Allen, from the [Arduboy library](https://github.com/Arduboy/Arduboy) by Kevin Bates and others | BSD-3-Clause |
+| [ArduboyFX](https://github.com/MrBlinky/ArduboyFX) | Mr.Blinky | CC0 |
+| [ArduboyTones](https://github.com/MLXXXp/ArduboyTones) | Scott Allen | MIT |
+| [Arduino AVR core](https://github.com/arduino/ArduinoCore-avr) | Arduino and its contributors | LGPL-2.1 |
+| [Ardens](https://github.com/tiberiusbrown/Ardens), the emulator that runs the browser version | Peter Brown | [MIT](docs/ARDENS_LICENSE.txt) |
+| [Poppins](https://github.com/itfoundry/Poppins) lettering | Indian Type Foundry | SIL Open Font License |
+
+The [Arduboy](https://www.arduboy.com) was created by Kevin Bates. This is a fan-made game. It isn't made, approved or supported by Arduboy.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
